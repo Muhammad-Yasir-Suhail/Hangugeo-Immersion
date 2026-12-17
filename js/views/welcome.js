@@ -45,7 +45,8 @@ export async function render(view) {
         <h1 class="lp-title"><span>Learn</span><span>Korean</span></h1>
         <p class="lp-tag">from your first letter to TOPIK 6</p>
         <p class="lp-lead">Flashcards, real-life conversations, dramas and YouTube with clickable subtitles and romanization, a pronunciation coach and games, in one app that works offline. Yeowu the fox keeps you company.</p>
-        <div class="row lp-ctas"><a class="btn primary lg" href="${appHref}">Start learning — free</a>${isAndroid() ? '' : '<a class="btn dark lg" href="dist/HangugeoImmersion.apk" download>⬇ Android app</a>'}</div>
+        <div class="row lp-ctas"><a class="btn primary lg" href="${appHref}">Start learning — free</a><button class="btn dark lg pwa-install">📲 Install app</button>${isAndroid() ? '' : '<a class="btn dark lg" href="dist/HangugeoImmersion.apk" download>⬇ Android app</a>'}</div>
+        ${isAndroid() ? '' : '<p class="lp-apk-note">Phone won\'t install the APK (Samsung Auto Blocker or Play Protect)? Open this page in Chrome on the phone and tap <b>Install app</b>, or Chrome menu ⋮ → <b>Add to Home screen</b> → Install. Same app, no APK needed. On iPhone: Share → Add to Home Screen.</p>'}
       </div>
       <div class="lp-hero-art"><span class="kana-bg">한</span><span class="kana-bg two">글</span>${fox('wave', 300)}</div>
     </section>
