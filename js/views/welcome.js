@@ -111,6 +111,7 @@ export async function render(view) {
 
     <footer class="lp-foot"><a class="brand" href="#/welcome">${foxMark(34)}<span><b>Hangugeo</b><small>Immersion</small></span></a>
       <nav><a href="${appHref}">Open the app</a>${isAndroid() ? '' : '<a href="dist/HangugeoImmersion.apk" download>Android app</a>'}<a href="#/settings">Data sources &amp; licences</a></nav>
+      <nav class="lp-sisters">Also free: <a href="https://nihongo-immersion.vercel.app/">Learn Japanese</a><a href="https://zhongwen-immersion.vercel.app/">Learn Chinese</a><a href="https://arabiya-immersion.vercel.app/">Learn Arabic</a></nav>
       <small class="muted">Made for learners of Korean. Dictionary and word list: 한국어기초사전 / KRDict, National Institute of Korean Language (CC BY-SA 2.0 KR); stroke data: Make Me a Hanzi (Arphic PL); sentences: Tatoeba (CC BY 2.0 FR).</small></footer>
   </div>`;
   view.querySelectorAll('.lp-nav nav a').forEach(a => a.onclick = e => { e.preventDefault(); view.querySelector(a.getAttribute('href'))?.scrollIntoView({ behavior: 'smooth' }); });
